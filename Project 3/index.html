@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clima - Mini App</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <main class="app">
+    <section class="card">
+      <header class="top">
+        <div>
+          <h1>Clima</h1>
+          <p class="sub">Busca una ciudad y mira el clima actual + 7 días</p>
+        </div>
+      </header>
+
+      <form id="searchForm" class="search" autocomplete="off">
+        <input id="cityInput" class="input" type="text" placeholder="Ej: Buenos Aires, Córdoba, Madrid..." />
+        <button class="btn" type="submit">Buscar</button>
+      </form>
+
+      <div id="status" class="status" aria-live="polite"></div>
+
+      <section id="current" class="current hidden" aria-label="Clima actual">
+        <div class="current-left">
+          <div id="place" class="place">—</div>
+          <div class="tempRow">
+            <div id="temp" class="temp">—</div>
+            <div class="badge" id="desc">—</div>
+          </div>
+          <div class="meta" id="updated">—</div>
+        </div>
+
+        <div class="current-right">
+          <div class="stat"><span>🌡️ Sensación</span><strong id="apparent">—</strong></div>
+          <div class="stat"><span>💧 Humedad</span><strong id="humidity">—</strong></div>
+          <div class="stat"><span>🌬️ Viento</span><strong id="wind">—</strong></div>
+          <div class="stat"><span>☀️ UV</span><strong id="uv">—</strong></div>
+        </div>
+      </section>
+
+      <section class="forecastWrap">
+        <h2>Pronóstico 7 días</h2>
+        <div id="forecast" class="forecast" aria-label="Pronóstico"></div>
+      </section>
+
+      <footer class="footer">
+        <small>Datos: Open-Meteo (sin API key)</small>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
